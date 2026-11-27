@@ -1,0 +1,10 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+<h2>Filtered Books per Publisher</h2>
+
+{% for publisher in publishers %}
+<p>{{ publisher.name }} - {{ publisher.book_count }}</p>
+{% endfor %}
+
+{% endblock %}

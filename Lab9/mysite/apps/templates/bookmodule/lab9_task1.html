@@ -1,0 +1,10 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+<h2>Book Availability</h2>
+
+{% for book in books %}
+<p>{{ book.title }} - {{ book.availability|floatformat:2 }}%</p>
+{% endfor %}
+
+{% endblock %}

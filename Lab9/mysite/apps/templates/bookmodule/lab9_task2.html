@@ -1,0 +1,10 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+<h2>Total Stock per Publisher</h2>
+
+{% for publisher in publishers %}
+<p>{{ publisher.name }} - {{ publisher.total_stock }}</p>
+{% endfor %}
+
+{% endblock %}

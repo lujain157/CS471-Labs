@@ -1,0 +1,16 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+<h2>Highly Rated Books</h2>
+
+{% for publisher in publishers %}
+<h3>{{ publisher.name }}</h3>
+<p>Count: {{ publisher.highly_rated }}</p>
+
+{% for book in publisher.rated_books %}
+<p>{{ book.title }} - Quantity: {{ book.quantity }}</p>
+{% endfor %}
+
+{% endfor %}
+
+{% endblock %}
